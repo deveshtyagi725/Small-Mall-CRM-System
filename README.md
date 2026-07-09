@@ -27,7 +27,14 @@ sales tracking, issue resolution and business analytics.
 
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/placeholder/dashboard.png" width="800"/>
+<h3>🚀 Salesforce CRM Dashboard</h3>
+
+<p>
+Tenant Management • Sales Analytics • Issue Tracking • Automation
+</p>
+
+<img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Platform-Salesforce-blue?style=for-the-badge"/>
 
 </div>
 
